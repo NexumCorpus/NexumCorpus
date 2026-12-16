@@ -27,10 +27,12 @@ Every claim below is meant to be checked in minutes, from a fresh clone, with no
 
 ```
 git clone https://github.com/NexumCorpus/glass-receipt
-cd glass-receipt/bundle-protoprimer-143 && python verify.py
+cd glass-receipt
+python verify.py --bundle bundle-protoprimer-143 --root 209eab8facfd85798cd08f557224e48a55bf3ba76982f814568b1c0a49658be2
+python selftest.py
 ```
 
-About one second, offline. It ends `VERDICT: VERIFIED`, or it names the cell that disagrees. Pass `--root 209eab8f…` to pin the published root. Then run `python selftest.py` from the repo root: it forges two copies of the bundle and the verifier must reject both. Three trials, six of six correct calls; each trial's kill rule was written before it ran, and the README says what is not claimed (one verifier per trial, two tamper types, no security proof).
+Look for `ROOT CHECK: PASS`, 53 recomputed cells and `SELFTEST: PASS`. The self-test changes a table cell and a sentence in separate copies and checks that the verifier rejects both. Use the verifier at the repository root. The historical copy sealed inside the bundle ignores command-line flags.
 
 More things you can run yourself:
 
