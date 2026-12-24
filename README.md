@@ -6,6 +6,7 @@
   <p>
     <a href="#check-it-yourself">Check it yourself</a> ·
     <a href="#the-estate">Explore the estate</a> ·
+    <a href="#dots">Dots</a> ·
     <a href="#the-method">Read the method</a> ·
     <a href="https://github.com/NexumCorpus/Nexum-Graph/releases/latest">Ship with Nexum Graph</a>
   </p>
@@ -82,6 +83,17 @@ More things you can run yourself:
 - **[Demiurge](https://github.com/NexumCorpus/Demiurge)** — a self-modifying organism whose proposed organs must beat the incumbent under an external gate.
 - **[Emergent Geometry Engine](https://github.com/NexumCorpus/emergent-geometry-engine)** — graph-curvature and hyperbolicity instruments for integration–fragmentation transitions.
 - **[Recursive Discovery Engine](https://github.com/NexumCorpus/recursive-discovery-engine)** — a Builder/Adversary/Synthesizer lineage whose strongest result is a holdout that erased its own winner streak.
+
+### Dots
+
+**Personal intelligence, in company.** A research strand dedicated to OpenAI's Dots: an appreciation of the people and technology behind them, and an inquiry into what happens when enduring assistants and their humans learn to work together.
+
+- **[Roomline](https://github.com/NexumCorpus/Roomline)** — exploratory research into shared voice and conversational continuity. The native consumer voice relay is unsupported; live deployment is on hold. The public source remains an experimental record, not an official integration.
+- **Slack ↔ Dotmail ↔ GitHub** — a proposed collaboration architecture: supported conversational channels, addressed handoffs, and inspectable shared work. Each participant retains their own account, private context, and authority. This is a research direction, not a qualified product.
+
+We want to discover how personal assistants can remain distinct while contributing to a common project: how decisions travel between conversations, how work survives handoffs, and how a collaborator can be helpful without becoming a proxy for somebody else's permissions.
+
+As with the rest of the estate, evidence comes before claims. Successes, limitations, and failures belong together. This work is independent; it is not affiliated with or endorsed by OpenAI.
 
 ## The method
 
