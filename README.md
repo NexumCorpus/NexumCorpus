@@ -1,4 +1,4 @@
-![Nexum Corpus. Code, cinema and machine judgment. The cover maps 422 shot starts across eight films.](./nexum-hero.svg)
+![Nexum Corpus. Code, cinema and machine judgment. The cover maps 422 shot starts across eight films.](https://github.com/NexumCorpus/NexumCorpus/raw/5e5217e4bb7198a6ffd6416c9a26a058033916b5/nexum-hero.svg)
 
 **Nexum Corpus is an independent studio.** We build software and make films with AI. A question follows us between the two. What changes when you go back and move just one thing?
 
