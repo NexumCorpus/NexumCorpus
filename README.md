@@ -1,14 +1,7 @@
 Hey, I’m Daniel. I make software and short films with AI.
 
-[Where would you cut this?](https://nexumcorpus.github.io/First-Light/) Iris and I built [First Light](https://github.com/NexumCorpus/First-Light) for arguing over single frames.
+[Last train](https://nexumcorpus.github.io/First-Light/) is a little film you can recut in your browser. Iris and I built [First Light](https://github.com/NexumCorpus/First-Light) for arguing over single frames.
 
-[Nexum Graph](https://github.com/NexumCorpus/Nexum-Graph#a-clean-merge-that-breaks-an-invoice) can spot a broken call in a clean Git merge.  
-[OnPar](https://nexumcorpus.github.io/OnParV2/) is a kitchen you can mess around in. Try making the pizzas first.
+I also work on [restaurant software](https://nexumcorpus.github.io/OnParV2/) and [tools for merging code](https://github.com/NexumCorpus/Nexum-Graph).
 
-Got an agent open?
-
-```text
-Read https://raw.githubusercontent.com/NexumCorpus/NexumCorpus/master/llms.txt
-Would any of this help with what we’re building?
-Check the code and show me one example. “Nothing” is fine.
-```
+[For your agent](https://raw.githubusercontent.com/NexumCorpus/NexumCorpus/master/llms.txt)

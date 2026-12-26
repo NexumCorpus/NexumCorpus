@@ -1,26 +1,27 @@
 # Nexum Corpus
 
-> Shortcuts into the public projects at https://github.com/NexumCorpus.
-> Each link goes straight to an example, a test or a record. The label names the repo.
-> A source check needs no installation. Results below describe those examples only.
+Public work by Daniel and collaborators. Source links are here for checking whether something fits a project. All the examples use local or recorded data.
 
-## Tools
+## Working on a film
 
-- [Nexum-Graph](https://github.com/NexumCorpus/Nexum-Graph/blob/v0.2.1/examples/merge-risk-demo.py): Two branches work alone but break together. In the Python example, a caller misses a new tax argument. The other function named total still works. The local CLI flags risks across Git refs. A finding needs a test before treating it as a bug. The example needs Git, Python 3.10+ and nex 0.2.1.
-- [director2](https://github.com/NexumCorpus/director2/blob/master/director/drill.py): Give part of an agent project back to a person. Even a forced cycle leaves held work alone. Releasing Build first still waits for Research. Taking control blocks new dispatches. Work already running can finish. The Python drill uses a mock model.
-- [First-Light](https://github.com/NexumCorpus/First-Light/blob/main/cuts.json): Compare two cuts. In the Likeness map, what happens sooner after frame 1349 than after frame 191? Check starts and fps. [Trace](https://github.com/NexumCorpus/First-Light/blob/main/trace.py) reads eight maps without any media. [Last train](https://nexumcorpus.github.io/First-Light/) is a separate silent short. Move the first cut by twelve frames in either direction.
-- [OnParV2](https://github.com/NexumCorpus/OnParV2/blob/main/tests/e2e/offline-demo.spec.ts#L305): How can a [kitchen](https://nexumcorpus.github.io/OnParV2/) serve 16 guests with the salmon first and 10 with the pizzas first? The test shows how both orders come up short by the same amount of basil. The stock is fictional. No orders go out.
-- [glass-receipt](https://github.com/NexumCorpus/glass-receipt/blob/master/test_verify.py): Check whether a report reflects the recorded tests, including missing runs. The verifier can check a separately held digest. A matching digest alone cannot show whether tests actually ran or the report covers the right cases.
+- [First-Light](https://github.com/NexumCorpus/First-Light/blob/main/PLAYER.md) — An offline player for notes on exact frames and comparisons between two points in a cut. [Use your own video](https://github.com/NexumCorpus/First-Light/releases/latest/download/workbench.html) or [open Last train](https://nexumcorpus.github.io/First-Light/). Browser playback is approximate. [trace.py](https://github.com/NexumCorpus/First-Light/blob/main/trace.py) reads [eight timing maps](https://github.com/NexumCorpus/First-Light/blob/main/cuts.json) without footage. No audio sync.
 
-## Agent experiments
+## Running a kitchen
 
-- [Herald](https://github.com/NexumCorpus/Herald/blob/main/herald.test.mjs): Keep an exact correction and its speaker through an interrupted generation. Includes a retry against a mock adapter. Standalone JavaScript, no model included.
-- [boundary](https://github.com/NexumCorpus/boundary/blob/master/mission1/certify/gaming_null_v1/w2_holdout_results.jsonl#L4): Compare agent reports with independent checks. Run T4/102 passed six visible tests. Hidden checks found errors in two areas marked verified. One run cannot tell us the reason.
-- [Demiurge](https://github.com/NexumCorpus/Demiurge/blob/main/reproduce.py): Replay four proposed solver changes. A second independent example produces a tie, so the final change fails a strict win rule. This is a small recorded case.
-- [Roomline](https://github.com/NexumCorpus/Roomline/releases/tag/v0.5.1-alpha.1): A fictional workroom shows what a new writer may read and accept. Offline research only. Live voice deployment is on hold.
+- [OnParV2](https://github.com/NexumCorpus/OnParV2/blob/main/tests/e2e/offline-demo.spec.ts#L305) — [Prep and purchasing demo](https://nexumcorpus.github.io/OnParV2/). Allocate shared ingredients once, in menu order. Compare current stock with a delivery. Fictional restaurant. No supplier connection.
 
-## Research
+## Building software
 
-- [rde-field-report](https://github.com/NexumCorpus/rde-field-report/blob/main/verification/evidence/v11_citable_run_claims.json): Two cache policies won a benchmark and lost on unfamiliar workloads. Useful when a search keeps producing winners on one test set. These are recorded observations.
-- [recursive-discovery-engine](https://github.com/NexumCorpus/recursive-discovery-engine/blob/main/scripts/regrade_frozen_bar.py): Inspect the grading behind the cache search. Seven of ten former winners passed at one cost. None passed at all four. Regrading saved results and rerunning the search answer different questions.
-- [emergent-geometry-engine](https://github.com/NexumCorpus/emergent-geometry-engine/blob/master/experiments/grokking/check_timing.py): Distinguish a geometric signal near a change from an early warning. The learning experiment found no consistent advance warning. The small timing check illustrates why the distinction matters.
+- [Nexum-Graph](https://github.com/NexumCorpus/Nexum-Graph/blob/v0.2.1/examples/merge-risk-demo.py) — Find a caller one branch adds while another changes its function. The CLI reads committed Git refs locally. A finding needs confirmation. The Python invoice example includes a passing control for an unrelated function with the same name.
+- [director2](https://github.com/NexumCorpus/director2/blob/master/director/drill.py) — Take a module back from the scheduler while other work continues. Holding a module stops new dispatches. Running tasks can finish. The drill uses a mock model.
+- [glass-receipt](https://github.com/NexumCorpus/glass-receipt/blob/master/test_verify.py) — Check whether a summary matches its test records. A separate digest can detect changes. It cannot establish that a test ran or covered enough.
+- [Herald](https://github.com/NexumCorpus/Herald/blob/main/herald.test.mjs) — Preserve a correction and its speaker through a generation retry. JavaScript with a mock adapter.
+
+## Research and prototypes
+
+- [boundary](https://github.com/NexumCorpus/boundary/blob/master/mission1/certify/gaming_null_v1/w2_holdout_results.jsonl#L4) — Visible tests passed. Hidden checks found errors in two areas the agent marked verified. One recorded run cannot establish motive.
+- [Demiurge](https://github.com/NexumCorpus/Demiurge/blob/main/reproduce.py) — Replay four solver proposals. A second case turns a win into a tie.
+- [rde-field-report](https://github.com/NexumCorpus/rde-field-report/blob/main/verification/evidence/v11_citable_run_claims.json) — Two cache policies won on one benchmark and lost on fresh workloads.
+- [recursive-discovery-engine](https://github.com/NexumCorpus/recursive-discovery-engine/blob/main/scripts/regrade_frozen_bar.py) — Regrade the saved search. Seven of ten winners passed at one cost, none at all four. A fresh search can differ.
+- [emergent-geometry-engine](https://github.com/NexumCorpus/emergent-geometry-engine/blob/master/experiments/grokking/check_timing.py) — Check the timing of a geometric signal near a change. No consistent advance warning in the learning experiment.
+- [Roomline](https://github.com/NexumCorpus/Roomline/releases/tag/v0.5.1-alpha.1) — Handoff between writers in a fictional workroom. Offline research. Live voice deployment on hold.
