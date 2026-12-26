@@ -7,6 +7,8 @@
     "dev": "vinext dev",
     "build": "vinext build",
     "start": "vinext start",
+    "edition": "node tools/edition.mjs",
+    "check": "tsc --noEmit --incremental false && node tools/edition.mjs --check",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next"
   },
   "dependencies": {

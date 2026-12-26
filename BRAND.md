@@ -1,47 +1,41 @@
-# Nexum Corpus public-surface system
+# How to read the cover
 
-## Position
+![Eight tracks on a half-twisted ribbon, with one cut in Likeness called out.](public/plate.svg)
 
-**Nexum Corpus builds instruments for verifiable machine work.**
+Pick the orange ring. That is shot 11 of *Likeness*, starting at frame 191. The next shot starts at 222 and the one after that at 246. Together, the two shots occupy 55 frames. Change their order on paper, leave the voice alone and ask where you would look for a difference. The field guide takes you to frame 1,349.
 
-The portfolio should sound exact, calm, and consequential. Lead with the problem a project solves, follow with evidence, and expose limitations before they become objections.
+## Drawing from an edit
 
-## Visual grammar
+Each of the eight films in [First Light](https://github.com/NexumCorpus/First-Light) gets a separate track across the width of a half-twisted ribbon. Every shot starts at one of the 422 dots. Travel around the ribbon by the fraction of the film elapsed, starting at zero and ending at one. A longer shot gets a larger dot, up to a cap. Color distinguishes the tracks. The wire lines describe the surface. They do not claim a relationship between films.
 
-- Base: obsidian `#070A12` and slate `#101827`
-- Type: system sans for names; system monospace for labels and evidence
-- Geometry: grids, orbital rings, measured intersections, sparse signal points
-- Accent colors identify projects; they do not change the shared chassis
-- No stock AI imagery, robot heads, glowing brains, or unsupported superlatives
+This is a projection. Marks can overlap. Read the exact [public frame register](https://github.com/NexumCorpus/First-Light/blob/ef2106c432b9903a8d9d6b85ba7ab6d66f7487f1/cuts.json) for timing. Frame numbers start at zero. The end of an interval is the first frame beyond it.
 
-## Copy grammar
+The wordmark pairs a plain sans serif with an italic serif. Measurements use monospace. The warm accent marks a choice or a point of attention. On a dark ground the tracks run from violet to ice blue to orange. Both versions have text alternatives.
 
-Every repository surface should answer, in order:
+## Reproduce the plate
 
-1. What is this?
-2. Why does it matter?
-3. What can I do in five minutes?
-4. What evidence supports the claim?
-5. What does it not claim?
-6. Where does it sit in the estate?
+Use Python 3.10 or newer with the standard library. From this checkout, pass the public `cuts.json` from First Light at commit `ef2106c`. The drawing script checks its SHA-256 after normalizing CRLF line endings. It needs no footage.
 
-Use verbs and observable outcomes. Prefer “detects semantic merge risk” to “revolutionizes collaboration.” Prefer “the holdout rejected every winner” to “state-of-the-art discovery.”
+```sh
+python -I tools/cover.py ../First-Light/cuts.json --check
+```
 
-## Shared portfolio line
+Omit `--check` to redraw [the profile cover](nexum-hero.svg) and [the web plate](public/plate.svg). The positions, sizes, colors and drawing order are set in [cover.py](tools/cover.py).
 
-> Instruments for verifiable machine work.
+## Read the field guide
 
-## Project accents
+Download [nexum.html](https://github.com/NexumCorpus/NexumCorpus/releases/download/field-guide-1/nexum.html) and open it in a browser. The six cases work offline. Use a mouse or tab into each set of choices and press the arrow keys. The links out to GitHub require a connection.
 
-| Project | Accent |
-|---|---|
-| Nexum Corpus | `#A78BFA` |
-| Atlas Station | `#22D3EE` |
-| Station | `#34D399` |
-| Director 2 | `#FBBF24` |
-| The Boundary Program | `#F472B6` |
-| OnPar | `#FB923C` |
-| Demiurge | `#FB7185` |
-| Emergent Geometry Engine | `#818CF8` |
-| Recursive Discovery Engine | `#A3E635` |
-| Nexum Graph | `#60A5FA` |
+The diagrams illustrate a paper edit and a selection of saved outcomes. The choices switch between those views. The page runs no models, compiles no software and sends no data. Follow the source links to inspect each experiment.
+
+The site and offline guide share [one component](app/page.tsx) and [one stylesheet](app/globals.css). To rebuild both, use Node.js 22.13 or newer and the committed lockfile.
+
+```sh
+npm ci
+npm run edition
+npm run check
+npm run lint
+npm run build
+```
+
+`npm run edition` writes the single HTML file with its styles and plate embedded. `npm run check` type-checks the project, compares the offline edition with a fresh render and checks the internal links. No server is needed to read the offline copy.

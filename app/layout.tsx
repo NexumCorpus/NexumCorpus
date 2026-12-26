@@ -1,36 +1,17 @@
-import type { Metadata } from 'next';
-import { Geist, Geist_Mono } from 'next/font/google';
-import './globals.css';
+import type { Metadata } from 'next'
+import './globals.css'
 
-const geist = Geist({ variable: '--font-geist', subsets: ['latin'] });
-const mono = Geist_Mono({ variable: '--font-mono', subsets: ['latin'] });
+const title = 'Change one thing · Nexum Corpus'
+const description = 'Six decisions in code, cinema and machine judgment. Change one choice in each case and follow the consequences back to the source.'
+const image = 'https://raw.githubusercontent.com/NexumCorpus/NexumCorpus/master/public/edition.png'
 
 export const metadata: Metadata = {
-  title: 'Nexum Corpus — Verifiable Machine Work',
-  description: 'An independent estate of agent infrastructure, research instruments, developer tools, and products built to survive inspection.',
-  openGraph: {
-    type: 'website',
-    title: 'Nexum Corpus — Verifiable Machine Work',
-    description: 'Instruments for verifiable machine work: agent infrastructure, research systems, developer tools, and products built to survive inspection.',
-    images: [{
-      url: 'https://raw.githubusercontent.com/NexumCorpus/NexumCorpus/master/public/og.png',
-      width: 1729,
-      height: 910,
-      alt: 'Nexum Corpus — Instruments for Verifiable Machine Work',
-    }],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Nexum Corpus — Verifiable Machine Work',
-    description: 'Instruments for verifiable machine work.',
-    images: ['https://raw.githubusercontent.com/NexumCorpus/NexumCorpus/master/public/og.png'],
-  },
-};
+  title, description,
+  icons: { icon: '/mark.svg' },
+  openGraph: { type: 'website', title, description, images: [{ url: image, width: 1240, height: 650, alt: 'Nexum Corpus' }] },
+  twitter: { card: 'summary_large_image', title, description, images: [image] },
+}
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return (
-    <html lang="en">
-      <body className={`${geist.variable} ${mono.variable}`}>{children}</body>
-    </html>
-  );
+export default function RootLayout({ children }: Readonly<{children: React.ReactNode}>) {
+  return <html lang="en"><body>{children}</body></html>
 }
